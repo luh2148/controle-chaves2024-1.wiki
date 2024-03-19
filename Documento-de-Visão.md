@@ -16,5 +16,5 @@ TEXTO Oportunidade de negócios
 |O problema seria|Problema|
 |----------------|--------|
 |**que afeta**|Afeta...|
-|** cujo impacto é|IMPACTO...|
+|** cujo impacto é**|IMPACTO...|
 |** é uma boa solução seria**...|
