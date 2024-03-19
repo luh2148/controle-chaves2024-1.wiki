@@ -1,5 +1,5 @@
 # Projeto Controle da posse de chaves
-O projeto é um running example das disciplina de Ánalise e ṕrojeto de Sistemas.
+O projeto é um running example da disciplina de Ánalise e ṕrojeto de Sistemas.
 # Equipe
 |nome|Responsabilidade|E-mail|GitHub|
 |----|----------------|------|------|
