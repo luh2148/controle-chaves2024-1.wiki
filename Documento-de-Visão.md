@@ -28,3 +28,6 @@ A forma como se dá o controle e gestão da vida acadêmica dos docentes, princi
 |que|indentidfica que o servirdor e/ou aluno de pose de chave e o momento(data e hora)de entrega e devolucaçao.|
 |diferente do|método atual e manual
 |nosso produto|é uma alternativa segura e eficaciente para o controle de entrega/pose das chaves.|
+
+# 3 Descrições da parte interessada
+## 3.1 Resumo da parte interessada
