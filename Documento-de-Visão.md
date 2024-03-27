@@ -15,6 +15,6 @@ TEXTO Oportunidade de negócios
 ## 2.2 Instrução do problema
 |O problema seria|Problema|
 |----------------|--------|
-|**que afeta**|servidoresb e alunos|
-|** cujo impacto é**|a limpeza dos laboratórios e aulas|
-|** é uma boa solução seria...|
+|**que afeta**|servidores e alunos|
+| **cujo impacto é**|a limpeza dos laboratórios e aulas|
+|**é uma boa solução seria**|Uma aplicação web para o cadrastro das chaves|
