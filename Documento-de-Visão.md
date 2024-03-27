@@ -1,4 +1,4 @@
-# **1. Introdução**https://github.com/luh2148/controle-chaves2024-1/wiki/Documento-de-Vis%C3%A3o/_edit
+# **1. Introdução**
 ## 1.1 propósito
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução do projeto keys.
 
