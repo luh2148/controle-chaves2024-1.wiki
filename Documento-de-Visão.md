@@ -32,3 +32,4 @@ A forma como se dá o controle e gestão da vida acadêmica dos docentes, princi
 # 3 Descrições da parte interessada
 ## 3.1 Resumo da parte interessada
 |Nome|Descrição|Responsabilidade|
+|----|---------|----------------|
