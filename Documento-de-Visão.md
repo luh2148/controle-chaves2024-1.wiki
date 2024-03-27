@@ -1,4 +1,4 @@
-# **1. Introdução**
+# **1. Introdução**https://github.com/luh2148/controle-chaves2024-1/wiki/Documento-de-Vis%C3%A3o/_edit
 ## 1.1 propósito
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução do projeto keys.
 
@@ -11,7 +11,7 @@ O software, a ser implementado, deve monitorar a presença e atividades escolare
 
 # **2. Posição**
 ## 2.1 Oportunidade de Negócios
-TEXTO Oportunidade de negócios
+A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
 
 ## **2.2 Instrução do problema**
 |O problema seria|Problema|
