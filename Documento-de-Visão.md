@@ -24,4 +24,7 @@ A forma como se dá o controle e gestão da vida acadêmica dos docentes, princi
 |Para|os servidores e alunos|
 |----|------------------------------|
 |que|necessitam de uma ferramenta para o controle da vida acadêmica dos alunos|
-
+|o|Projeto Keys é uma aplicação web|
+|que|indentidfica que o servirdor e/ou aluno de pose de chave e o momento(data e hora)de entrega e devolucaçao.|
+|diferente do|método atual e manual
+|é uma alternativa segura e eficaciente para o controle de entrega/pose das chaves.|
