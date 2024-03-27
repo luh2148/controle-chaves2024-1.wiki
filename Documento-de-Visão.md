@@ -22,3 +22,4 @@ A forma como se dá o controle e gestão da vida acadêmica dos docentes, princi
 
 # 2.3 Instrução de posição do produto
 |Para|o corpo docente e responsáveis|
+|----|------------------------------|
