@@ -33,3 +33,4 @@ A forma como se dá o controle e gestão da vida acadêmica dos docentes, princi
 ## 3.1 Resumo da parte interessada
 |Nome|Descrição|Responsabilidade|
 |----|---------|----------------|
+|Equipe de desenvolvimento|Estudantes da Instituição IFPI Campus Angical|Desenvolver e Implementar o software.|
