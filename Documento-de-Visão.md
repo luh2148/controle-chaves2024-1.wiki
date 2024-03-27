@@ -34,3 +34,4 @@ A forma como se dá o controle e gestão da vida acadêmica dos docentes, princi
 |Nome|Descrição|Responsabilidade|
 |----|---------|----------------|
 |Equipe de desenvolvimento|Estudantes da Instituição IFPI Campus Angical|Desenvolver e Implementar o software.|
+|Desenvolver e Implementar o software.|Estudantes da Instituição IFPI Campus Angical|Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
