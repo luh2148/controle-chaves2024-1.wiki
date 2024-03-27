@@ -41,3 +41,4 @@ A forma como se dá o controle e gestão da vida acadêmica dos docentes, princi
 |Necessidade|Prioridade|Interesses|Solução atual|Solução proposta|
 |-----------|----------|----------|-------------|----------------|
 |Gerir a vida acadêmica dos alunos/servidores|Alta|Manter o controle diário de entrada/saída das chaves controlar as atividades acadêmicas.|Método manual e ineficiente, utilizando também o aplicativo Acadêmicos.|Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.|
+|Notificar os responsáveis|Alta|Informar os responsáveis sobre entrada/saída das chaves.|Os responsáveis recebem um SMS sobre a entrada das cahves.|
