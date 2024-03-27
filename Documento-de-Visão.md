@@ -45,3 +45,5 @@ A forma como se dá o controle e gestão da vida acadêmica dos docentes, princi
 
 # 4 Visão geral do produto
 ## 4.1 Perspectiva do Produto
+
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída das chaves utilizando um leitor de códigos de barra, existente na instituição. O leitor vai fazer a identificação de cada responsalvel que ira pegar a chave através do sitema web, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída das chave. Cada responsável terá acesso a movimentaçao das chave, que fornecerá informações como: quem pegou,o horário das entrega e com que está a chave,a pessoa autorizada.
