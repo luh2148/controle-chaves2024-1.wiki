@@ -35,4 +35,9 @@ A forma como se dá o controle e gestão da vida acadêmica dos docentes, princi
 |----|---------|----------------|
 |Equipe de desenvolvimento|Estudantes da Instituição IFPI Campus Angical|Desenvolver e Implementar o software.|
 |Desenvolver e Implementar o software.|Estudantes da Instituição IFPI Campus Angical|Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
-|Servidores|Do instituto IFPI campus Angical|
+|Servidores|Do instituto IFPI campus Angical|Disponibilizar informaçoẽs sobre a chave|
+
+## 3.2 Principais necessidades da parte interessada
+|Necessidade|Prioridade|Interesses|Solução atual|Solução proposta|
+|-----------|----------|----------|-------------|----------------|
+|Gerir a vida acadêmica dos alunos/servidores|Alta|Manter o controle diário de entrada/saída das chaves controlar as atividades acadêmicas.|Método manual e ineficiente, utilizando também o aplicativo Acadêmicos.|Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.|
