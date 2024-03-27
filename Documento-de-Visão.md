@@ -20,4 +20,4 @@ TEXTO Oportunidade de negócios
 | **cujo impacto é**|a limpeza dos laboratórios e aulas|
 |**é uma boa solução seria**|Uma aplicação web para o cadrastro das entrega e pose das chaves|
 
-#**2.3 Instrução de posição do produto**
+# 2.3 Instrução de posição do produto
