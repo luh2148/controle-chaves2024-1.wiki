@@ -23,5 +23,5 @@ A forma como se dá o controle e gestão da vida acadêmica dos docentes, princi
 # 2.3 Instrução de posição do produto
 |Para|os servidores e alunos|
 |----|------------------------------|
-|necessitam de uma ferramenta para o controle da vida acadêmica dos alunos|
+|que|necessitam de uma ferramenta para o controle da vida acadêmica dos alunos|
 
