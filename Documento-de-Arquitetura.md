@@ -5,8 +5,7 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 ## Este artefato documenta assuntos relacionados a posse das chaves.
 # 2. Visão dos Casos de Uso
 
-
-
+![Diagrama caso de uso drawio (1)](https://github.com/luh2148/controle-chaves2024-1/assets/163914833/d996d589-fbc8-4e24-862e-1992ede43fbc)
 
 ## 2.1 Atores de Casos de Uso
 |Ator|Descrição|
