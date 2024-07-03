@@ -18,3 +18,7 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 |Caso de Uso|Descrição|
 |-----------|---------|
 |UC01 - Manter controles das chaves|Criar,monitorar,controlar|
+|UC02 - Registrar chaves|Registrar quem pegou a chave|
+|UC03 - Registrar as chaves pega|Registrar a chave que ta em uso|
+|UC04 - Registrar notificação|notificar o uso da chave|
+|UC05 - Manter Responsáveis
