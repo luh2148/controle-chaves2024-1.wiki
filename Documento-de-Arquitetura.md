@@ -13,3 +13,8 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 |usuário|É o perfil comum de acesso ao sistema; alunos e terceirizado.|
 |Servidor|Docente e Técnicos Administrativos.|
 |Vigilante|Perfil responsável por gerenciar posse das chaves.|
+
+# 2.2 Descrições de Casos de Uso
+|Caso de Uso|Descrição|
+|-----------|---------|
+|UC01 - Manter controles das chaves|Criar,monitorar,controlar|
