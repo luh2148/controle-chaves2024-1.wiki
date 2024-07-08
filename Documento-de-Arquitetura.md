@@ -22,3 +22,5 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 |UC03 - Registrar as chaves pega|Registrar a chave que ta em uso|
 |UC04 - Registrar notificação|notificar o uso da chave|
 |UC05 - Manter Responsáveis|
+|UC06 - Consultar aluno|
+UC07 - Visualizar número de faltas|
