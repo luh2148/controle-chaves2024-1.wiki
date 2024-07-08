@@ -19,7 +19,7 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 |-----------|---------|
 |UC01 -Solicitar autorização|Solicitar a autorização da posse da chave|
 |UC02 - Consultar a posse da chave|ver com quem está a chave|
-|UC03 - Cadrastrar posse da chave|cadrastar a entrega da chave pra |
+|UC03 - Cadrastrar posse da chave|cadrastar a entrega da chave pra um usuario|
 |UC04 - Retirar posse da chave|Cadrastar a retirar posse da chave do usuario|
 |UC05 - manter chave| cadrastar e alterar os dados da chave|
 |UC06 - Transferir posse da chave|Passar a posse da chave pra outro usuario|
