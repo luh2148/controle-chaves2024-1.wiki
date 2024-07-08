@@ -23,4 +23,4 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 |UC04 - Retirar posse da chave|Cadrastar a retirar posse da chave do usuario|
 |UC05 - manter chave| cadrastar e alterar os dados da chave|
 |UC06 - Transferir posse da chave|Passar a posse da chave pra outro usuario|
-UC07 - Autorizar posse da chave|Liberar acesso da chave pra um usuario|
+UC07 - Autorizar posse da chave|Autorizar a solicitação pra Liberar acesso da chave pra o usuario|
