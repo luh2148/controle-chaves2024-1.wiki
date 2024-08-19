@@ -26,8 +26,8 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 UC07 - Autorizar posse da chave|Autorizar a solicitação pra Liberar acesso da chave pra o usuario|
 # 3. Visão Lógico
 ## 3.1 Classes
-![diagrama19 drawio](https://github.com/user-attachments/assets/91f52b4d-3f96-4746-9c5e-0325947eb420)
-ico
+![diagrama19 drawio](https://github.com/user-attachments/assets/e8a6d725-9b02-4b96-a5da-089a8924efef)
+
 
 ## 3.2 Colaboracçao entre Classes
 * O Objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sitema.
