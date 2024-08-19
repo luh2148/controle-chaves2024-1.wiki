@@ -25,9 +25,9 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 |UC06 - Transferir posse da chave|Passar a posse da chave pra outro usuario|
 UC07 - Autorizar posse da chave|Autorizar a solicitação pra Liberar acesso da chave pra o usuario|
 # 3. Visão Lógico
+## 3.1 Classes
 ![diagrama19 drawio](https://github.com/user-attachments/assets/91f52b4d-3f96-4746-9c5e-0325947eb420)
 ico
-## 3.1 Classes
 
 ## 3.2 Colaboracçao entre Classes
-* O 
+* O Objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sitema.
