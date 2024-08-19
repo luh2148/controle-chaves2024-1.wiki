@@ -30,3 +30,5 @@ UC07 - Autorizar posse da chave|Autorizar a solicitação pra Liberar acesso da 
 
 ## 3.2 Colaboracçao entre Classes
 * O Objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sitema.
+
+## 3.2.1 Cartão CRC
