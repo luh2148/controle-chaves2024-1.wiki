@@ -35,6 +35,14 @@ UC07 - Autorizar posse da chave|Autorizar a solicitação pra Liberar acesso da 
 ![luziele](https://github.com/user-attachments/assets/5174c2b6-25b7-4946-a454-71abbd4dde6d)
 
 #3.2.2 Lógica das Responsabilidades
-**Calsse**: Posse
-**Responsabilidades: cadrastar() - Cadastar a posse de uma chave para um usúario.
+**Classe**: Posse
+**Responsabilidade**s: cadrastar() - Cadastar a posse de uma chave para um usúario.
+- Verificar se o usuário(matricula) existe.
+- Criar objeto usuário.
+- Verificar se a chave(código) existe.
+- Criar objetivo chave.
+- Verificar se a chave está disponível.
+- Verificar se o usuário tem autorização.
+- Add data de entrega da chave.
+- Mudar a Chave para Indisponível.
 
