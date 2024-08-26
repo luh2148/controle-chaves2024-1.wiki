@@ -34,3 +34,7 @@ UC07 - Autorizar posse da chave|Autorizar a solicitação pra Liberar acesso da 
 ## 3.2.1 Cartão CRC
 ![luziele](https://github.com/user-attachments/assets/5174c2b6-25b7-4946-a454-71abbd4dde6d)
 
+#3.2.2 Lógica das Responsabilidades
+**Calsse**: Posse
+**Responsabilidades: cadrastar() - Cadastar a posse de uma chave para um usúario.
+
