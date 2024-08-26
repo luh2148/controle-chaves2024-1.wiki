@@ -39,7 +39,7 @@ UC07 - Autorizar posse da chave|Autorizar a solicitação pra Liberar acesso da 
 **Classe**: Posse
 **Responsabilidade**s: cadrastar() - Cadastar a posse de uma chave para um usuário.
 - Verificar se o usuário(matricula) existe.
-- Criar objeto Responsabilidade**s: cadrastar() - Cadastar a posse de uma chave para um usúario.
+- Criar objeto usuário com a matricula repassada.
 - Verificar se a chave(código) existe.
 - Criar objetivo chave.
 - Verificar se a chave está disponível.
@@ -48,5 +48,6 @@ UC07 - Autorizar posse da chave|Autorizar a solicitação pra Liberar acesso da 
 - Mudar a Chave para Indisponível.
 
 **Responsabilidade**: devolver() - Retirar a posse de uma chave de um usuário.
+-  Verificar se a chave existe.
 - 
 
