@@ -44,10 +44,31 @@ UC07 - Autorizar posse da chave|Autorizar a solicitação pra Liberar acesso da 
 - Criar objetivo chave.
 - Verificar se a chave está disponível.
 - Verificar se o usuário tem autorização.
+- Validar usuário com senha.
 - Add data de entrega da chave.
 - Mudar a Chave para Indisponível.
 
 **Responsabilidade**: devolver() - Retirar a posse de uma chave de um usuário.
--  Verificar se a chave existe.
+- Verificar se a chave(código) existe.
+- Add data de devolver da chave.
+- Mudar a Chave para disponível.
+
+**Responsabilidade**: pesquisar() - Pesquisar a posse de uma chave.
+- Se uma chave informada. Verificar se a chave existe.
+- Exibir os dados do Usuário que está com a chave.
+- Caso contrario, se um usuário for informado, Verificar se esse usuário existe.
+- Exibir os dados da Chave que está de posse as usuário.
+
+**Responsabilidade**: emAberto() - lisatr todas as chaves não devolvida.
 - 
+-
+-
+
+**Responsabilidade**:notificar() - Gerar notificação para todos os usuário que não devolveram as chaves.
+-
+-
+-
+
+**Responsabilidade**: transferir() - Transferir a posse de uma chave para outro usuário.
+-
 
