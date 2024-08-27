@@ -69,5 +69,5 @@ UC07 - Autorizar posse da chave|Autorizar a solicitação pra Liberar acesso da 
 
 **Responsabilidade**: transferir() - Transferir a posse de uma chave para outro usuário.
 - Mudar posse pra outro usuário.
-- 
+- Verificar os dados da posse da chave do usuário.
 
