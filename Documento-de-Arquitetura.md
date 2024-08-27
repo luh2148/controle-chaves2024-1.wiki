@@ -59,16 +59,15 @@ UC07 - Autorizar posse da chave|Autorizar a solicitação pra Liberar acesso da 
 - Caso contrario, se um usuário for informado, Verificar se esse usuário existe.
 - Exibir os dados da Chave que está de posse as usuário.
 
-**Responsabilidade**: emAberto() - lisatr todas as chaves não devolvida.
-- 
--
--
+**Responsabilidade**: emAberto() - listar todas as chaves não devolvida.
+- Filtrar as posses que não tem data de devolução registradas.
+- Retornar as posses que estão em aberto.
 
 **Responsabilidade**:notificar() - Gerar notificação para todos os usuário que não devolveram as chaves.
--
--
--
+- Exibir uma notificação para o usuário com data e hora pra devolução.
+- Add data de devolver da chave.
 
 **Responsabilidade**: transferir() - Transferir a posse de uma chave para outro usuário.
--
+- Mudar posse pra outro usuário.
+- 
 
