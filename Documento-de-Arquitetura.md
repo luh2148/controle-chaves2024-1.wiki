@@ -32,7 +32,8 @@ UC07 - Autorizar posse da chave|Autorizar a solicitação pra Liberar acesso da 
 * O Objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sitema.
 
 ## 3.2.1 Cartão CRC
-![luziele](https://github.com/user-attachments/assets/5174c2b6-25b7-4946-a454-71abbd4dde6d)
+![luzielebarbosa](https://github.com/user-attachments/assets/f40f68f0-827c-4e12-8957-6da242d06867)
+
 
 #3.2.2 Lógica das Responsabilidades
 
